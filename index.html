@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hii เกี๊ยวซ่า | HII GYOZA - สูตรต้นตำหรับญี่ปุ่น | Japanese Authentic Recipe</title>
+  <meta name="description" content="Hii เกี๊ยวซ่า - เกี๊ยวซ่าปั้นสดสูตรต้นตำหรับญี่ปุ่น Freshly Handmade Gyoza with Japanese Authentic Recipe. เกี๊ยวซ่าดั้งเดิม, เกี๊ยวซ่าไส้กุ้ง, กุยช่ายทอด" />
+  <meta name="keywords" content="เกี๊ยวซ่า, gyoza, Hii Gyoza, เกี๊ยวซ่าปั้นสด, กุยช่ายทอด, Japanese food, อาหารญี่ปุ่น" />
+  <meta property="og:title" content="Hii เกี๊ยวซ่า | HII GYOZA" />
+  <meta property="og:description" content="เกี๊ยวซ่าปั้นสดสูตรต้นตำหรับญี่ปุ่น Freshly Handmade Gyoza" />
+  <meta property="og:type" content="restaurant" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥟</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== MOBILE OVERLAY ===== -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ===== IMAGE LIGHTBOX POPUP ===== -->
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-info">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <div class="lightbox-price" id="lightboxPrice"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="images/logo.webp" alt="Hii Gyoza Logo" />
+        <span>HII GYOZA</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="nav.about">เกี่ยวกับเรา</a>
+        <a href="#menu" data-i18n="nav.menu">เมนู</a>
+        <a href="#gallery" data-i18n="nav.gallery">แกลเลอรี่</a>
+        <a href="#contact" data-i18n="nav.contact">ติดต่อ</a>
+
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="th">TH</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中文</button>
+        </div>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.webp" alt="Hii Gyoza Hero" />
+    </div>
+    <div class="hero-gradient"></div>
+    <div class="jp-pattern"></div>
+
+    <!-- Steam particles -->
+    <div class="smoke-container" id="heroSmoke"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="flag">🇯🇵</span>
+        <span data-i18n="hero.badge">สูตรต้นตำหรับญี่ปุ่น</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="gold" data-i18n="hero.title1">Hii เกี๊ยวซ่า</span>
+      </h1>
+      <div class="hero-subtitle" data-i18n="hero.title2">HII GYOZA</div>
+      <p class="hero-tagline" data-i18n="hero.tagline">เกี๊ยวซ่าปั้นสด สูตรต้นตำหรับญี่ปุ่น อร่อยทุกคำ สดใหม่ทุกวัน</p>
+
+      <div class="hero-cta-group">
+        <a href="#menu" class="btn-primary">
+          <span>🥟</span>
+          <span data-i18n="hero.cta1">ดูเมนูอาหาร</span>
+        </a>
+        <a href="#contact" class="btn-outline">
+          <span>📍</span>
+          <span data-i18n="hero.cta2">ติดต่อเรา</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section about-section" id="about">
+    <div class="jp-pattern"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="about.label">ABOUT US</span>
+        <h2 class="section-title" data-i18n-html="about.title"><span class="gold">Hii เกี๊ยวซ่า</span> เรื่องราวของเรา</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrap reveal-left">
+          <div class="about-image">
+            <img src="images/original-gyoza.webp" alt="Original Gyoza" />
+            <!-- Steam on about image -->
+            <div class="smoke-container" id="aboutSmoke"></div>
+          </div>
+          <div class="about-accent-box"></div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <h3 data-i18n="about.heading">เกี๊ยวซ่าปั้นสด สูตรต้นตำหรับญี่ปุ่น</h3>
+          <p data-i18n="about.desc1">Hii เกี๊ยวซ่า คือร้านเกี๊ยวซ่าที่ใส่ใจในทุกขั้นตอน ตั้งแต่การคัดเลือกวัตถุดิบคุณภาพ ไปจนถึงการปั้นด้วยมือทุกชิ้น เพื่อให้คุณได้ลิ้มรส ความอร่อยแบบต้นตำหรับญี่ปุ่น</p>
+          <p data-i18n="about.desc2">ทุกจานปรุงสดใหม่ ใช้สูตรดั้งเดิมจากญี่ปุ่นแท้ๆ เพื่อรสชาติที่กลมกล่อม กรอบนอกนุ่มใน พร้อมเสิร์ฟด้วยน้ำจิ้มสูตรเฉพาะ</p>
+
+          <div class="about-features">
+            <div class="about-feature-item">
+              <span class="icon">🤲</span>
+              <span data-i18n="about.feat1">ปั้นสดทุกวัน</span>
+            </div>
+            <div class="about-feature-item">
+              <span class="icon">🇯🇵</span>
+              <span data-i18n="about.feat2">สูตรต้นตำรับญี่ปุ่น</span>
+            </div>
+            <div class="about-feature-item">
+              <span class="icon">🥬</span>
+              <span data-i18n="about.feat3">วัตถุดิบสด</span>
+            </div>
+            <div class="about-feature-item">
+              <span class="icon">💰</span>
+              <span data-i18n="about.feat4">ราคาเข้าถึงง่าย</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="section menu-section" id="menu">
+    <div class="jp-pattern"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="menu.label">OUR MENU</span>
+        <h2 class="section-title" data-i18n-html="menu.title"><span class="gold">เมนู</span>แนะนำ</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Menu Card 1: Original Gyoza (แก้1) -->
+        <div class="menu-card reveal" id="menu-card-original"
+             data-popup-img="images/002.webp"
+             data-popup-title="เกี๊ยวซ่าดั้งเดิม"
+             data-popup-title-en="Original Gyoza"
+             data-popup-title-zh="原味饺子"
+             data-popup-desc="เกี๊ยวซ่าปั้นสดไส้หมูสูตรต้นตำหรับ ย่างกรอบทั้งสองด้าน เสิร์ฟร้อนๆ พร้อมน้ำจิ้มสูตรพิเศษ"
+             data-popup-desc-en="Freshly handmade pork gyoza with authentic recipe, pan-fried to golden crispy perfection. Served hot with special dipping sauce."
+             data-popup-desc-zh="新鲜手工猪肉饺子，采用正宗配方，煎至金黄酥脆。热腾腾搭配特制蘸汁上桌。"
+             data-popup-price="55">
+          <div class="menu-card-image">
+            <img src="images/002.webp" alt="Original Gyoza" loading="lazy" />
+            <div class="menu-card-overlay">
+              <span class="view-full-icon">🔍</span>
+              <span data-i18n="menu.viewfull">ดูรูปเต็ม</span>
+            </div>
+            <div class="menu-price-tag">฿55</div>
+            <!-- Steam -->
+            <div class="smoke-container menu-smoke" id="menuSmoke1"></div>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title" data-i18n="menu.item1.title">เกี๊ยวซ่าดั้งเดิม</h3>
+            <p class="menu-card-title-en" data-i18n="menu.item1.subtitle">Original Gyoza</p>
+            <p class="menu-card-desc" data-i18n="menu.item1.desc">เกี๊ยวซ่าปั้นสดไส้หมูสูตรต้นตำหรับ ย่างกรอบทั้งสองด้าน เสิร์ฟร้อนๆ พร้อมน้ำจิ้มสูตรพิเศษ</p>
+          </div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">55.- <span data-i18n="menu.perset">/ ชุด</span></div>
+            <div class="menu-badge" data-i18n="menu.handmade">🤲 ปั้นสด</div>
+          </div>
+        </div>
+
+        <!-- Menu Card 2: Shrimp Gyoza (แก้2) -->
+        <div class="menu-card reveal" id="menu-card-shrimp" style="transition-delay: 0.15s;"
+             data-popup-img="images/001.webp"
+             data-popup-title="เกี๊ยวซ่าไส้กุ้ง"
+             data-popup-title-en="Shrimp Filled Gyoza"
+             data-popup-title-zh="鲜虾饺子"
+             data-popup-desc="เกี๊ยวซ่าไส้กุ้งตัวใหญ่ เนื้อแน่น กรอบนอกนุ่มใน มาพร้อมกุ้งสดตัวโตเต็มคำ"
+             data-popup-desc-en="Gyoza filled with large fresh shrimp, crispy outside and tender inside. Comes with whole jumbo shrimp in every bite."
+             data-popup-desc-zh="大个鲜虾饺子，外皮酥脆内馅鲜嫩，每一口都有整只大虾。"
+             data-popup-price="65">
+          <div class="ribbon" data-i18n="menu.bestseller">🔥 ขายดี</div>
+          <div class="menu-card-image">
+            <img src="images/001.webp" alt="Shrimp Filled Gyoza" loading="lazy" />
+            <div class="menu-card-overlay">
+              <span class="view-full-icon">🔍</span>
+              <span data-i18n="menu.viewfull">ดูรูปเต็ม</span>
+            </div>
+            <div class="menu-price-tag">฿65</div>
+            <div class="smoke-container menu-smoke" id="menuSmoke2"></div>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title" data-i18n="menu.item2.title">เกี๊ยวซ่าไส้กุ้ง</h3>
+            <p class="menu-card-title-en" data-i18n="menu.item2.subtitle">Shrimp Filled Gyoza</p>
+            <p class="menu-card-desc" data-i18n="menu.item2.desc">เกี๊ยวซ่าไส้กุ้งตัวใหญ่ เนื้อแน่น กรอบนอกนุ่มใน มาพร้อมกุ้งสดตัวโตเต็มคำ</p>
+          </div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">65.- <span data-i18n="menu.perset">/ ชุด</span></div>
+            <div class="menu-badge" data-i18n="menu.premium">🦐 พรีเมียม</div>
+          </div>
+        </div>
+
+        <!-- Menu Card 3: Chives Cakes (แก้3) -->
+        <div class="menu-card reveal" id="menu-card-chives" style="transition-delay: 0.3s;"
+             data-popup-img="images/003.webp"
+             data-popup-title="กุยช่ายทอด"
+             data-popup-title-en="Crispy Fried Chives Cakes"
+             data-popup-title-zh="煎韭菜盒子"
+             data-popup-desc="กุยช่ายทอดกรอบนอกนุ่มใน ราดซอสหวาน โรยกระเทียมเจียว เมนูทานเล่นยอดนิยม"
+             data-popup-desc-en="Crispy fried chives cakes drizzled with sweet sauce and topped with fried garlic. A popular appetizer choice."
+             data-popup-desc-zh="外酥内软的韭菜盒子，淋上甜酱，撒上炸蒜，是热门开胃小吃。"
+             data-popup-price="40">
+          <div class="menu-card-image">
+            <img src="images/003.webp" alt="Fried Chives Cakes" loading="lazy" />
+            <div class="menu-card-overlay">
+              <span class="view-full-icon">🔍</span>
+              <span data-i18n="menu.viewfull">ดูรูปเต็ม</span>
+            </div>
+            <div class="menu-price-tag">฿40</div>
+            <div class="smoke-container menu-smoke" id="menuSmoke3"></div>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title" data-i18n="menu.item3.title">กุยช่ายทอด</h3>
+            <p class="menu-card-title-en" data-i18n="menu.item3.subtitle">Crispy Fried Chives Cakes</p>
+            <p class="menu-card-desc" data-i18n="menu.item3.desc">กุยช่ายทอดกรอบนอกนุ่มใน ราดซอสหวาน โรยกระเทียมเจียว เมนูทานเล่นยอดนิยม</p>
+          </div>
+          <div class="menu-card-footer">
+            <div class="menu-card-price">40.- <span data-i18n="menu.perset">/ ชุด</span></div>
+            <div class="menu-badge" data-i18n="menu.popular">⭐ ยอดนิยม</div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="section highlights-section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="gallery.label">GALLERY</span>
+        <h2 class="section-title" data-i18n-html="gallery.title"><span class="gold">แกลเลอรี่</span>อาหาร</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="highlights-grid reveal">
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603290149.webp" alt="Gyoza Gallery 1" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603290150.webp" alt="Gyoza Gallery 2" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603291236 (3).webp" alt="Gyoza Gallery 3" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603291237.webp" alt="Gyoza Gallery 4" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603291256.webp" alt="Gyoza Gallery 5" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603291318 (2).webp" alt="Gyoza Gallery 6" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603291334.webp" alt="Gyoza Gallery 7" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+        <div class="highlight-item">
+          <img src="images/gallery/ultra_realistic_Thai_202603291348.webp" alt="Gyoza Gallery 8" loading="lazy" />
+          <div class="highlight-overlay"><span>🥟</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="jp-pattern"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label" data-i18n="contact.label">CONTACT US</span>
+        <h2 class="section-title" data-i18n-html="contact.title"><span class="gold">ติดต่อ</span>เรา</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <!-- Phone -->
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4 data-i18n="contact.phone.title">โทรศัพท์</h4>
+              <p><a href="tel:0929828877">092 982 8877</a></p>
+            </div>
+          </div>
+
+          <!-- Social -->
+          <div class="contact-card" id="contact-social">
+            <div class="contact-icon">📱</div>
+            <div>
+              <h4 data-i18n="contact.social.title">โซเชียลมีเดีย</h4>
+              <p data-i18n="contact.social.desc">ติดตามเราเพื่อรับข่าวสารและโปรโมชั่น</p>
+              <div class="social-links">
+                <a href="https://www.tiktok.com/@hiigyoza" target="_blank" rel="noopener" class="social-link" aria-label="TikTok" title="TikTok">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.75a8.27 8.27 0 004.76 1.5v-3.45a4.85 4.85 0 01-1-.11z"/></svg>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61578367305658" target="_blank" rel="noopener" class="social-link" aria-label="Facebook" title="Facebook">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+                <!-- Instagram & LINE hidden for now - coming soon -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-card" id="contact-location">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4 data-i18n="contact.location.title">สถานที่ตั้ง</h4>
+              <p data-i18n="contact.location.desc">เปิดทุกวัน พบเราได้ที่ตลาดและอีเวนต์ต่างๆ</p>
+              <p style="margin-top:8px;">
+                <a href="https://maps.app.goo.gl/1e1m1HZzfJ8LUoPP8" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;" data-i18n="contact.location.link">
+                  📍 ดูแผนที่ Google Maps
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map -->
+        <div class="map-container reveal-right">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3777.1133324352495!2d98.954442!3d18.793102!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3b004d5e7239%3A0x441d4d112b106bd!2sHii%20Gyoza!5e0!3m2!1sth!2sth!4v1774771554543!5m2!1sth!2sth"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Hii Gyoza Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-content">
+      <div class="footer-logo">🥟 HII GYOZA</div>
+      <p class="footer-text" data-i18n="footer.tagline">
+        เกี๊ยวซ่าปั้นสด สูตรต้นตำหรับญี่ปุ่น | Freshly Handmade Gyoza - Japanese Authentic Recipe
+      </p>
+      <div class="footer-divider"></div>
+      <p class="footer-text">
+        © 2026 Hii Gyoza. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
